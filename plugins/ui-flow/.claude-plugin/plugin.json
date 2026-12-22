@@ -1,0 +1,14 @@
+{
+  "name": "ui-flow",
+  "displayName": "UI Flow",
+  "version": "1.0.0",
+  "description": "디자인 기준, 목업, 구현, 점검을 한 흐름으로 묶어 화면을 새로 만들거나 기존 화면을 개선합니다.",
+  "author": {
+    "name": "Taek-D",
+    "url": "https://github.com/Taek-D"
+  },
+  "homepage": "https://github.com/Taek-D/castletaek-skills",
+  "repository": "https://github.com/Taek-D/castletaek-skills",
+  "license": "MIT",
+  "keywords": ["ui", "design-system", "accessibility", "workflow", "korean"]
+}

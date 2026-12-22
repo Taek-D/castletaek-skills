@@ -1,0 +1,31 @@
+{
+  "name": "castletaek-skills",
+  "description": "1인 개발자와 프리랜서를 위한 한국어 Claude Code 스킬 모음",
+  "owner": {
+    "name": "Taek-D",
+    "url": "https://github.com/Taek-D"
+  },
+  "plugins": [
+    {
+      "name": "apps-in-toss-release",
+      "source": "./plugins/apps-in-toss-release",
+      "description": "앱인토스 미니앱 코드를 읽고 콘솔 출시 등록에 넣을 문구와 설정 초안을 만듭니다. (비공식)",
+      "category": "productivity",
+      "keywords": ["apps-in-toss", "앱인토스", "release", "korean"]
+    },
+    {
+      "name": "freelance-project-reporter",
+      "source": "./plugins/freelance-project-reporter",
+      "description": "git 커밋을 읽어 외주 고객에게 보여 줄 Notion 작업 보고서를 만듭니다.",
+      "category": "productivity",
+      "keywords": ["freelance", "외주", "notion", "report", "korean"]
+    },
+    {
+      "name": "ui-flow",
+      "source": "./plugins/ui-flow",
+      "description": "디자인 기준, 목업, 구현, 점검을 한 흐름으로 묶어 화면을 새로 만들거나 기존 화면을 개선합니다.",
+      "category": "development",
+      "keywords": ["ui", "design-system", "accessibility", "workflow", "korean"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "freelance-project-reporter",
+  "displayName": "Freelance Project Reporter",
+  "version": "1.0.0",
+  "description": "git 커밋을 읽어 외주 고객에게 보여 줄 Notion 작업 보고서를 만듭니다.",
+  "author": {
+    "name": "Taek-D",
+    "url": "https://github.com/Taek-D"
+  },
+  "homepage": "https://github.com/Taek-D/castletaek-skills",
+  "repository": "https://github.com/Taek-D/castletaek-skills",
+  "license": "MIT",
+  "keywords": ["freelance", "외주", "notion", "report", "korean"]
+}
