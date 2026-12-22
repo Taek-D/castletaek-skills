@@ -1,0 +1,19 @@
+{
+  "name": "ai-dev-workflow",
+  "displayName": "AI Dev Workflow",
+  "version": "1.0.0",
+  "description": "코딩 에이전트가 명세, 계획, 구현, 검증, 정리 순서로 일하게 합니다.",
+  "author": {
+    "name": "Taek-D",
+    "url": "https://github.com/Taek-D"
+  },
+  "homepage": "https://github.com/Taek-D/castletaek-skills",
+  "repository": "https://github.com/Taek-D/castletaek-skills",
+  "license": "MIT",
+  "keywords": [
+    "coding",
+    "debugging",
+    "security",
+    "korean"
+  ]
+}

@@ -2,26 +2,54 @@
 
 1인 개발자와 프리랜서로 일하면서 직접 쓰려고 만든 Claude Code 스킬 모음입니다. 필요한 것만 골라 설치할 수 있습니다.
 
-| 플러그인 | 하는 일 | 필요한 것 |
-|---|---|---|
-| `apps-in-toss-release` | 앱인토스 미니앱 코드를 읽고 콘솔 출시 등록에 넣을 문구와 설정 초안을 만듭니다. | 없음 |
-| `freelance-project-reporter` | git 커밋을 읽어 외주 고객에게 보여 줄 Notion 작업 보고서를 만듭니다. | git, Notion MCP |
-| `ui-flow` | 디자인 기준, 목업, 구현, 점검을 한 흐름으로 묶어 화면을 만들거나 개선합니다. | 없음 (외부 스킬이 있으면 함께 사용) |
+## 스킬 목록
+
+**화면 만들기**
+
+| 플러그인 | 하는 일 |
+|---|---|
+| [ui-flow](plugins/ui-flow/README.md) | 디자인 기준, 목업, 구현, 점검을 명령 하나로 이어서 진행합니다. |
+| [ui-design-brief](plugins/ui-design-brief/README.md) | 새 화면을 만들기 전에 자료를 읽고 배치, 스타일, 부품을 정해 한 단계씩 만들게 합니다. |
+| [ui-design-polish](plugins/ui-design-polish/README.md) | 이미 만든 화면의 버튼 위계, 간격, 색, 입력창, 상태, 문구를 다듬고 넘기기 전에 점검합니다. |
+
+**개발과 자동화**
+
+| 플러그인 | 하는 일 |
+|---|---|
+| [ai-dev-workflow](plugins/ai-dev-workflow/README.md) | 코딩 에이전트가 명세, 계획, 구현, 검증, 정리 순서로 일하게 합니다. |
+| [ai-work-setup](plugins/ai-work-setup/README.md) | 반복해서 시키는 일을 찾아 자동화하고 지침, 스킬, 프롬프트를 점검합니다. |
+| [apps-in-toss-release](plugins/apps-in-toss-release/README.md) | 앱인토스 미니앱 코드를 읽고 콘솔 출시 등록에 넣을 문구와 설정 초안을 만듭니다. (비공식) |
+
+**프리랜서와 1인 사업**
+
+| 플러그인 | 하는 일 |
+|---|---|
+| [freelance-project-reporter](plugins/freelance-project-reporter/README.md) | git 커밋을 읽어 외주 고객에게 보여 줄 Notion 작업 보고서를 만듭니다. |
+| [business-check](plugins/business-check/README.md) | 서비스 아이디어를 만들기 전에 검증하고 가격, 수익 구조, 출시 준비를 점검합니다. |
+| [local-outreach](plugins/local-outreach/README.md) | 도움이 필요한 지역 가게를 찾아 한 곳씩 맞춘 제안 메시지 초안을 만듭니다. |
 
 ## 설치
 
-Claude Code에서 마켓플레이스를 먼저 추가합니다.
+Claude Code에서 마켓플레이스를 추가하고 원하는 플러그인을 설치합니다.
 
 ```text
 /plugin marketplace add Taek-D/castletaek-skills
+/plugin install ui-design-polish@castletaek-skills
 ```
 
-그다음 필요한 플러그인만 설치합니다.
+전부 설치하려면 터미널에 아래를 붙여넣습니다.
 
 ```text
-/plugin install apps-in-toss-release@castletaek-skills
-/plugin install freelance-project-reporter@castletaek-skills
-/plugin install ui-flow@castletaek-skills
+claude plugin marketplace add Taek-D/castletaek-skills
+claude plugin install apps-in-toss-release@castletaek-skills
+claude plugin install freelance-project-reporter@castletaek-skills
+claude plugin install ui-flow@castletaek-skills
+claude plugin install ui-design-brief@castletaek-skills
+claude plugin install ui-design-polish@castletaek-skills
+claude plugin install ai-dev-workflow@castletaek-skills
+claude plugin install ai-work-setup@castletaek-skills
+claude plugin install business-check@castletaek-skills
+claude plugin install local-outreach@castletaek-skills
 ```
 
 설치한 뒤 새 세션을 열거나 `/reload-plugins`를 실행하면 됩니다.
@@ -31,8 +59,10 @@ Claude Code에서 마켓플레이스를 먼저 추가합니다.
 평소 말하듯 요청하면 맞는 스킬이 실행됩니다.
 
 ```text
-앱인토스 출시 등록 정보 정리해줘
+이 화면 어딘가 어색한데 다듬어줘
+배포 전에 보안 점검해줘
 오늘 작업 정리해서 고객 보고 페이지 만들어줘
+이 아이디어 될까
 ```
 
 `ui-flow`는 명령으로도 부를 수 있습니다.
@@ -42,17 +72,12 @@ Claude Code에서 마켓플레이스를 먼저 추가합니다.
 /ui-flow:improve 접근성 위주로 봐줘
 ```
 
-자세한 내용은 플러그인 폴더의 README에 있습니다.
-
-- [apps-in-toss-release](plugins/apps-in-toss-release/README.md)
-- [freelance-project-reporter](plugins/freelance-project-reporter/README.md)
-- [ui-flow](plugins/ui-flow/README.md)
-
 ## 알아 둘 점
 
-- 결과물은 초안입니다. 콘솔에 등록하거나 고객에게 보내기 전에 직접 확인하세요.
-- `apps-in-toss-release`는 토스가 만들거나 보증한 도구가 아닙니다. 콘솔 규칙은 바뀔 수 있으니 [앱인토스 개발자센터](https://developers-apps-in-toss.toss.im/)를 함께 확인하세요.
-- `ui-flow`가 함께 쓰는 외부 스킬은 이 저장소에 들어 있지 않습니다. 각 원저자의 저장소에서 설치하고 그 라이선스를 따르세요.
+- 결과물은 초안입니다. 등록하거나 보내기 전에 직접 확인하세요.
+- `apps-in-toss-release`는 토스가 만들거나 보증한 도구가 아닙니다. 콘솔 규칙은 [앱인토스 개발자센터](https://developers-apps-in-toss.toss.im/)에서 함께 확인하세요.
+- 외부 스킬, 사이트, 도구는 링크로만 소개합니다. 이용 조건과 라이선스는 각각 확인하세요.
+- UI, 개발, 자동화, 사업 관련 스킬은 공개된 여러 글을 참고해 제 방식으로 다시 정리한 것입니다. 잘못된 내용이나 출처 문제가 있으면 [이슈](https://github.com/Taek-D/castletaek-skills/issues)로 알려 주세요.
 
 ## 라이선스
 

@@ -1,0 +1,19 @@
+{
+  "name": "business-check",
+  "displayName": "Business Check",
+  "version": "1.0.0",
+  "description": "서비스 아이디어를 만들기 전에 검증하고 가격, 수익 구조, 출시 준비를 점검합니다.",
+  "author": {
+    "name": "Taek-D",
+    "url": "https://github.com/Taek-D"
+  },
+  "homepage": "https://github.com/Taek-D/castletaek-skills",
+  "repository": "https://github.com/Taek-D/castletaek-skills",
+  "license": "MIT",
+  "keywords": [
+    "startup",
+    "pricing",
+    "launch",
+    "korean"
+  ]
+}

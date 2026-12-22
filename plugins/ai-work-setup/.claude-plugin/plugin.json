@@ -1,0 +1,19 @@
+{
+  "name": "ai-work-setup",
+  "displayName": "AI Work Setup",
+  "version": "1.0.0",
+  "description": "반복해서 시키는 일을 찾아 자동화하고 지침, 스킬, 프롬프트를 점검합니다.",
+  "author": {
+    "name": "Taek-D",
+    "url": "https://github.com/Taek-D"
+  },
+  "homepage": "https://github.com/Taek-D/castletaek-skills",
+  "repository": "https://github.com/Taek-D/castletaek-skills",
+  "license": "MIT",
+  "keywords": [
+    "automation",
+    "prompt",
+    "skills",
+    "korean"
+  ]
+}

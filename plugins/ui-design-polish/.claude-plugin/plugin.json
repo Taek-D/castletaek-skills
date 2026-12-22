@@ -1,0 +1,20 @@
+{
+  "name": "ui-design-polish",
+  "displayName": "UI Design Polish",
+  "version": "1.0.0",
+  "description": "이미 만든 화면의 버튼 위계, 간격, 색, 입력창, 상태, 문구를 다듬고 넘기기 전에 점검합니다.",
+  "author": {
+    "name": "Taek-D",
+    "url": "https://github.com/Taek-D"
+  },
+  "homepage": "https://github.com/Taek-D/castletaek-skills",
+  "repository": "https://github.com/Taek-D/castletaek-skills",
+  "license": "MIT",
+  "keywords": [
+    "ui",
+    "ux",
+    "review",
+    "accessibility",
+    "korean"
+  ]
+}

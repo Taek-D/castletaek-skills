@@ -11,21 +11,111 @@
       "source": "./plugins/apps-in-toss-release",
       "description": "앱인토스 미니앱 코드를 읽고 콘솔 출시 등록에 넣을 문구와 설정 초안을 만듭니다. (비공식)",
       "category": "productivity",
-      "keywords": ["apps-in-toss", "앱인토스", "release", "korean"]
+      "keywords": [
+        "apps-in-toss",
+        "앱인토스",
+        "release",
+        "korean"
+      ]
     },
     {
       "name": "freelance-project-reporter",
       "source": "./plugins/freelance-project-reporter",
       "description": "git 커밋을 읽어 외주 고객에게 보여 줄 Notion 작업 보고서를 만듭니다.",
       "category": "productivity",
-      "keywords": ["freelance", "외주", "notion", "report", "korean"]
+      "keywords": [
+        "freelance",
+        "외주",
+        "notion",
+        "report",
+        "korean"
+      ]
     },
     {
       "name": "ui-flow",
       "source": "./plugins/ui-flow",
       "description": "디자인 기준, 목업, 구현, 점검을 한 흐름으로 묶어 화면을 새로 만들거나 기존 화면을 개선합니다.",
       "category": "development",
-      "keywords": ["ui", "design-system", "accessibility", "workflow", "korean"]
+      "keywords": [
+        "ui",
+        "design-system",
+        "accessibility",
+        "workflow",
+        "korean"
+      ]
+    },
+    {
+      "name": "ui-design-brief",
+      "source": "./plugins/ui-design-brief",
+      "description": "새 화면을 만들기 전에 자료를 읽고 배치, 스타일, 부품을 정해 한 단계씩 만들게 합니다.",
+      "category": "development",
+      "keywords": [
+        "ui",
+        "design",
+        "figma",
+        "korean"
+      ]
+    },
+    {
+      "name": "ui-design-polish",
+      "source": "./plugins/ui-design-polish",
+      "description": "이미 만든 화면의 버튼 위계, 간격, 색, 입력창, 상태, 문구를 다듬고 넘기기 전에 점검합니다.",
+      "category": "development",
+      "keywords": [
+        "ui",
+        "ux",
+        "review",
+        "accessibility",
+        "korean"
+      ]
+    },
+    {
+      "name": "ai-dev-workflow",
+      "source": "./plugins/ai-dev-workflow",
+      "description": "코딩 에이전트가 명세, 계획, 구현, 검증, 정리 순서로 일하게 합니다.",
+      "category": "development",
+      "keywords": [
+        "coding",
+        "debugging",
+        "security",
+        "korean"
+      ]
+    },
+    {
+      "name": "ai-work-setup",
+      "source": "./plugins/ai-work-setup",
+      "description": "반복해서 시키는 일을 찾아 자동화하고 지침, 스킬, 프롬프트를 점검합니다.",
+      "category": "productivity",
+      "keywords": [
+        "automation",
+        "prompt",
+        "skills",
+        "korean"
+      ]
+    },
+    {
+      "name": "business-check",
+      "source": "./plugins/business-check",
+      "description": "서비스 아이디어를 만들기 전에 검증하고 가격, 수익 구조, 출시 준비를 점검합니다.",
+      "category": "productivity",
+      "keywords": [
+        "startup",
+        "pricing",
+        "launch",
+        "korean"
+      ]
+    },
+    {
+      "name": "local-outreach",
+      "source": "./plugins/local-outreach",
+      "description": "도움이 필요한 지역 가게를 찾아 한 곳씩 맞춘 제안 메시지 초안을 만듭니다.",
+      "category": "productivity",
+      "keywords": [
+        "freelance",
+        "outreach",
+        "외주",
+        "korean"
+      ]
     }
   ]
 }
