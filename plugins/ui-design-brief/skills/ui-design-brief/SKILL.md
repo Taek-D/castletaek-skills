@@ -82,6 +82,8 @@ description: "새 화면, 랜딩 페이지, 대시보드, 컴포넌트를 처음
 7. 움직임
 8. 점검
 
+Claude Opus 5.6이 만든 화면이 너무 단순하면 요청 끝에 "더 보기 좋게 만들어 줘"를 붙여 본다. [앤트로픽 안내](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6)에 따르면 출력 토큰이 약 15~40% 늘고 시간도 더 걸리므로 시안처럼 보여 줄 화면에만 쓴다.
+
 앞 단계에서 정한 값은 다음 단계에서 바꾸지 않는다. 바꿔야 하면 이유를 적고 앞 단계로 돌아간다. 코딩 에이전트에게 나눠 맡길 때 쓸 문구는 `references/prompts.md`에 있다.
 
 ## 6. 피그마와 코드를 오갈 때

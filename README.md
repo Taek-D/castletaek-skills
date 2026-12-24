@@ -54,6 +54,19 @@ claude plugin install local-outreach@castletaek-skills
 
 설치한 뒤 새 세션을 열거나 `/reload-plugins`를 실행하면 됩니다.
 
+## 업데이트
+
+자동 업데이트는 기본으로 꺼져 있습니다. 켜려면 Claude Code에서 `/plugin`을 입력하고 **Marketplaces** 탭에서 `castletaek-skills`를 고른 뒤 자동 업데이트를 켭니다. 한 번만 켜 두면 새 버전이 나왔을 때 알아서 받습니다.
+
+바로 받으려면 같은 메뉴에서 **Update marketplace**를 고르거나 터미널에서 플러그인마다 실행합니다.
+
+```text
+claude plugin marketplace update castletaek-skills
+claude plugin update ui-design-polish@castletaek-skills
+```
+
+받은 내용은 새 세션부터 적용됩니다. 열려 있는 세션에는 `/reload-plugins`를 실행하세요.
+
 ## 사용 예
 
 평소 말하듯 요청하면 맞는 스킬이 실행됩니다.
