@@ -1,0 +1,19 @@
+{
+  "name": "ai-dev-delegate",
+  "displayName": "AI Dev Delegate",
+  "version": "1.0.0",
+  "description": "Claude Code에 큰 일을 맡길 요청문을 쓰고, 어디서 돌리고 어떻게 확인할지 정합니다.",
+  "author": {
+    "name": "Taek-D",
+    "url": "https://github.com/Taek-D"
+  },
+  "homepage": "https://github.com/Taek-D/castletaek-skills",
+  "repository": "https://github.com/Taek-D/castletaek-skills",
+  "license": "MIT",
+  "keywords": [
+    "delegation",
+    "prompt",
+    "automation",
+    "korean"
+  ]
+}

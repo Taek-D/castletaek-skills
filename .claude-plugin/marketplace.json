@@ -95,6 +95,18 @@
       ]
     },
     {
+      "name": "ai-dev-delegate",
+      "source": "./plugins/ai-dev-delegate",
+      "description": "Claude Code에 큰 일을 맡길 요청문을 쓰고, 어디서 돌리고 어떻게 확인할지 정합니다.",
+      "category": "development",
+      "keywords": [
+        "delegation",
+        "prompt",
+        "automation",
+        "korean"
+      ]
+    },
+    {
       "name": "ai-work-setup",
       "source": "./plugins/ai-work-setup",
       "description": "반복해서 시키는 일을 찾아 자동화하고 지침, 스킬, 프롬프트를 점검합니다.",

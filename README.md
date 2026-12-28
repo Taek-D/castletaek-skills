@@ -18,6 +18,7 @@
 | 플러그인 | 하는 일 |
 |---|---|
 | [ai-dev-workflow](plugins/ai-dev-workflow/README.md) | 코딩 에이전트가 명세, 계획, 구현, 검증, 정리 순서로 일하게 합니다. |
+| [ai-dev-delegate](plugins/ai-dev-delegate/README.md) | Claude Code에 큰 일을 맡길 요청문을 쓰고, 어디서 돌리고 어떻게 확인할지 정합니다. |
 | [ai-work-setup](plugins/ai-work-setup/README.md) | 반복해서 시키는 일을 찾아 자동화하고 지침, 스킬, 프롬프트를 점검합니다. |
 | [apps-in-toss-release](plugins/apps-in-toss-release/README.md) | 앱인토스 미니앱 코드를 읽고 콘솔 출시 등록에 넣을 문구와 설정 초안을 만듭니다. (비공식) |
 
@@ -49,6 +50,7 @@ claude plugin install ui-flow@castletaek-skills
 claude plugin install ui-design-brief@castletaek-skills
 claude plugin install ui-design-polish@castletaek-skills
 claude plugin install ai-dev-workflow@castletaek-skills
+claude plugin install ai-dev-delegate@castletaek-skills
 claude plugin install ai-work-setup@castletaek-skills
 claude plugin install business-check@castletaek-skills
 claude plugin install local-outreach@castletaek-skills
@@ -77,6 +79,7 @@ claude plugin update ui-design-polish@castletaek-skills
 이 고객 메모로 사용자 시나리오 써줘
 이 화면 어딘가 어색한데 다듬어줘
 배포 전에 보안 점검해줘
+이거 Claude Code에 통째로 맡기게 요청문 써줘
 오늘 작업 정리해서 고객 보고 페이지 만들어줘
 이 아이디어 될까
 ```
