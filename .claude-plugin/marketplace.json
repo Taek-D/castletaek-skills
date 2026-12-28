@@ -32,6 +32,19 @@
       ]
     },
     {
+      "name": "ux-scenario-board",
+      "source": "./plugins/ux-scenario-board",
+      "description": "기능을 정하기 전에 사용자 시나리오와 컷별 콘티를 쓰고, 근거와 가정을 나눠 보여 줍니다.",
+      "category": "development",
+      "keywords": [
+        "ux",
+        "planning",
+        "storyboard",
+        "scenario",
+        "korean"
+      ]
+    },
+    {
       "name": "ui-flow",
       "source": "./plugins/ui-flow",
       "description": "디자인 기준, 목업, 구현, 점검을 한 흐름으로 묶어 화면을 새로 만들거나 기존 화면을 개선합니다.",

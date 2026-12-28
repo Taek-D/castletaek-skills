@@ -4,10 +4,11 @@
 
 ## 스킬 목록
 
-**화면 만들기**
+**기획과 화면 만들기**
 
 | 플러그인 | 하는 일 |
 |---|---|
+| [ux-scenario-board](plugins/ux-scenario-board/README.md) | 기능을 정하기 전에 사용자 시나리오와 컷별 콘티를 쓰고, 근거와 가정을 나눠 보여 줍니다. |
 | [ui-flow](plugins/ui-flow/README.md) | 디자인 기준, 목업, 구현, 점검을 명령 하나로 이어서 진행합니다. |
 | [ui-design-brief](plugins/ui-design-brief/README.md) | 새 화면을 만들기 전에 자료를 읽고 배치, 스타일, 부품을 정해 한 단계씩 만들게 합니다. |
 | [ui-design-polish](plugins/ui-design-polish/README.md) | 이미 만든 화면의 버튼 위계, 간격, 색, 입력창, 상태, 문구를 다듬고 넘기기 전에 점검합니다. |
@@ -43,6 +44,7 @@ Claude Code에서 마켓플레이스를 추가하고 원하는 플러그인을 �
 claude plugin marketplace add Taek-D/castletaek-skills
 claude plugin install apps-in-toss-release@castletaek-skills
 claude plugin install freelance-project-reporter@castletaek-skills
+claude plugin install ux-scenario-board@castletaek-skills
 claude plugin install ui-flow@castletaek-skills
 claude plugin install ui-design-brief@castletaek-skills
 claude plugin install ui-design-polish@castletaek-skills
@@ -72,6 +74,7 @@ claude plugin update ui-design-polish@castletaek-skills
 평소 말하듯 요청하면 맞는 스킬이 실행됩니다.
 
 ```text
+이 고객 메모로 사용자 시나리오 써줘
 이 화면 어딘가 어색한데 다듬어줘
 배포 전에 보안 점검해줘
 오늘 작업 정리해서 고객 보고 페이지 만들어줘
