@@ -1,7 +1,7 @@
 {
   "name": "ux-scenario-board",
   "displayName": "UX Scenario Board",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "기능을 정하기 전에 사용자 시나리오와 컷별 콘티를 쓰고, 근거와 가정을 나눠 보여 줍니다.",
   "author": {
     "name": "Taek-D",
